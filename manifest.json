@@ -1,0 +1,1 @@
+{"name":"Dropcut","short_name":"Dropcut","description":"Drop in videos, cut them, save an MP4. Runs on your device.","start_url":"./","display":"standalone","background_color":"#f0432a","theme_color":"#f0432a","icons":[{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"},{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
